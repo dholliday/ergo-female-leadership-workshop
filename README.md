@@ -2,7 +2,7 @@
 
 A 45-minute, hands-on Microsoft Copilot workshop. Attendees take a short quiz, follow a guided trail in PowerPoint or Excel, and add custom skills that make Copilot work the ERGO way.
 
-Live site: https://fizamusthafa.github.io/ergo-female-leadership-workshop/
+Live site: https://dholliday.github.io/ergo-female-leadership-workshop/
 
 - `site/` is the published static site: plain HTML, CSS and JavaScript, no build step. It also works offline from the folder.
 - Pushing to `main` publishes `site/` to GitHub Pages through `.github/workflows/publish.yml`.
