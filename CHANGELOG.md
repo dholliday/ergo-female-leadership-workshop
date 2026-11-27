@@ -14,6 +14,8 @@ does not use version numbers; the live site always reflects `main`.
 - GitHub Pages publish workflow (`.github/workflows/publish.yml`) that deploys `site/` on
   every push to `main`, with a manual trigger.
 - `CLAUDE.md` and this changelog.
+- README credit naming [fizamusthafa](https://github.com/fizamusthafa) as the original author
+  of the workshop.
 
 ### Changed
 
